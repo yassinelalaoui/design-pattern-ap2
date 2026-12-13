@@ -1,0 +1,7 @@
+target/
+transcripts/
+rapport*.md
+rapport*.tex
+rapport*.pdf
+figures/
+screenshots/
